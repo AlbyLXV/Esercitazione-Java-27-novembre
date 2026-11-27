@@ -1,13 +1,17 @@
 package cliente;
 public class ClienteTest {
-    public static void main (String args[]) {
-        Cliente mioCliente = new Cliente();
+    public static void main(String args[]) {
+        Cliente cliente1 = new Cliente();
+        cliente1.clienteID = 2026;
+        cliente1.clienteNuovo = true;     
+        cliente1.totaleAcquisti = 0.0;
 
-        
-        mioCliente.clienteID = 2026;
-        mioCliente.clienteNuovo = true;
-        mioCliente.totaleAcquisti = 123.45;
+        Cliente cliente2 = new Cliente();
+        cliente2.clienteID = 2026;
+        cliente2.clienteNuovo = false;     
+        cliente2.totaleAcquisti = 123.45;
 
-        mioCliente.displayInfoCliente();
+        cliente1.displayInfoCliente();
+        cliente2.displayInfoCliente();
     }
 }
